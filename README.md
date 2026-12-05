@@ -10,7 +10,7 @@ I work on **structural** and **transportation engineering**, and I share my proj
 ## 📂 Projects
 | Project | Area | Link |
 |---|---|---|
-| Mode distribution using the four-step travel demand model (CE 351) | Transportation | [View](https://github.com/mohiuddin-ce/ce351-four-step-travel-demand-model) |
+| Mode distribution using the four-step travel demand model (CE 351) | Transportation | [View](https://github.com/mohiuddin-ce/ce351-four-step-travel-demand-model) | | Two-way slab design calculator (Excel tool) | Structural | [View](https://github.com/mohiuddin-ce/two-way-slab-design-calculator) |
 
 ## 🛠️ Tools
 [e.g. AutoCAD, ETABS, Microsoft Excel]
