@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Md Mohiuddin 👋
 
-<!--
-**mohiuddin-ce/mohiuddin-ce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Civil Engineering student at **East West University**, Dhaka, Bangladesh.
+I work on **structural** and **transportation engineering**, and I share my projects here as open resources for other civil engineering students.
 
-Here are some ideas to get you started:
+## 🔨 Currently working on
+- **Capstone project:** analysis and design of a five-storey residential building
+- **Research:** use of waste materials in concrete for more sustainable, low-cost construction
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+| Project | Area | Link |
+|---|---|---|
+| Mode distribution using the four-step travel demand model (CE 351) | Transportation | [View](https://github.com/mohiuddin-ce/ce351-four-step-travel-demand-model) |
+
+## 🛠️ Tools
+[e.g. AutoCAD, ETABS, Microsoft Excel]
+
+## 🎯 Goal
+To build free, transparent calculation tools based on the Bangladesh National Building Code (BNBC), so students and junior engineers can learn and check their designs without expensive software.
+
+## 📫 Connect
+[LinkedIn] www.linkedin.com/in/with-md-mohi-uddin
